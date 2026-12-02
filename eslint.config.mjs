@@ -21,18 +21,18 @@ export default defineConfig([
     {
         settings: {
             react: {
-                version: "detect",
+                version: "19.1.0",
             },
         },
     },
     {
         rules: {
-            "import/prefer-default-export": "off",
             "no-console": "error",
             "no-unreachable": "error",
             "react/react-in-jsx-scope": "off",
             "react-hooks/exhaustive-deps": "warn",
             "react-hooks/rules-of-hooks": "warn",
+            "prettier/prettier": "error",
         },
     },
     globalIgnores([
