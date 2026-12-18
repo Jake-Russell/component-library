@@ -53,14 +53,14 @@
         "jest": "^30.0.0",
         "jest-environment-jsdom": "^30.0.0",
         "prettier": "^3.6.0",
-        "rollup": "^4.46.3",
+        "rollup": "^5.0.0",
         "rollup-plugin-peer-deps-external": "^2.2.4",
         "rollup-plugin-postcss": "^4.0.2",
-        "sass": "^1.108.2",
+        "sass": "^2.0.0",
         "sass-loader": "^17.1.1",
         "storybook": "^11.0.1",
         "ts-jest": "^29.3.4",
-        "typescript": "^6.0.3",
+        "typescript": "^7.0.0",
         "typescript-eslint": "^8.74.0"
     },
     "overrides": {
