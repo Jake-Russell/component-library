@@ -60,9 +60,7 @@ updates:
                   - "typescript"
 
     - package-ecosystem: github-actions
-      directory:
-          - "/"
-          - "/.github/workflows/*"
+      directory: "/"
       schedule:
           interval: "cron"
           cronjob: "0 6 * * 1"

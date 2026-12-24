@@ -1,6 +1,12 @@
 import { Preview } from "@storybook/react-webpack5";
 import { MINIMAL_VIEWPORTS } from "storybook/viewport";
 
+// Inject global font family
+const font = "Inter, system-ui, Avenir, Helvetica, Arial, sans-serif";
+const style = document.createElement("style");
+style.innerHTML = `body { font-family: ${font}; margin: 16px !important; }`;
+document.head.appendChild(style);
+
 const preview: Preview = {
     parameters: {
         actions: { argTypesRegex: "^on[A-Z].*" },
