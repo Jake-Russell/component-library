@@ -1,107 +1,13 @@
 .btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 0.5em;
+    background-color: red;
+    color: white;
+    padding: 8px;
     border: none;
     border-radius: 4px;
-    font-weight: 600;
-    font-family: inherit;
     cursor: pointer;
-    transition:
-        background-color 0.2s ease-in-out,
-        color 0.2s ease-in-out,
-        box-shadow 0.2s ease-in-out,
-        transform 0.2s ease-in-out,
-        filter 0.2s ease-in-out;
+    transition: transform 0.2s ease-in-out;
 
-    padding: 0.5em 1.5em;
-    outline: none;
-    position: relative;
-    min-width: 2.5em;
-    min-height: 2.5em;
-
-    &:hover:not(:disabled) {
-        transform: scale(1.02);
-        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
-    }
-}
-
-.primary {
-    background-color: var(--primary, #2563eb);
-    color: #fff;
-    &:hover:not(:disabled) {
-        background-color: color-mix(in srgb, var(--primary, #2563eb) 85%, #000 15%);
-    }
-}
-
-.secondary {
-    background-color: var(--secondary, #e5e7eb);
-    color: #111827;
-    &:hover:not(:disabled) {
-        background-color: color-mix(in srgb, var(--secondary, #e5e7eb) 85%, #000 15%);
-    }
-}
-
-.tertiary {
-    background-color: var(--tertiary, #f3f4f6);
-    color: #111827;
-    &:hover:not(:disabled) {
-        background-color: color-mix(in srgb, var(--tertiary, #f3f4f6) 85%, #000 15%);
-    }
-}
-
-.danger {
-    background-color: var(--danger, #dc2626);
-    color: #fff;
-    &:hover:not(:disabled) {
-        background-color: color-mix(in srgb, var(--danger, #dc2626) 85%, #000 15%);
-    }
-}
-
-.small {
-    font-size: 0.85rem;
-    padding: 0.25em 1em;
-}
-
-.medium {
-    font-size: 1rem;
-    padding: 0.5em 1.5em;
-}
-
-.large {
-    font-size: 1.25rem;
-    padding: 0.75em 2em;
-}
-
-.fullWidth {
-    width: 100%;
-    display: flex;
-}
-
-:disabled,
-[aria-disabled="true"] {
-    opacity: 0.5;
-    cursor: not-allowed;
-}
-
-.iconRight {
-    flex-direction: row-reverse;
-}
-
-.spinner {
-    margin-left: 0.5em;
-    width: 1em;
-    height: 1em;
-    border: 2px solid #fff;
-    border-top: 2px solid #2563eb;
-    border-radius: 50%;
-    animation: spin 0.7s linear infinite;
-    display: inline-block;
-}
-
-@keyframes spin {
-    to {
-        transform: rotate(360deg);
+    &:hover {
+        transform: scale(1.05);
     }
 }
