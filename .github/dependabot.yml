@@ -1,0 +1,80 @@
+version: 2
+updates:
+    - package-ecosystem: npm
+      directory: /
+      schedule:
+          interval: "cron"
+          cronjob: "0 6 * * 1"
+      open-pull-requests-limit: 10
+      cooldown:
+          default-days: 1
+      commit-message:
+          prefix: "dependabot(npm)"
+      labels:
+          - "dependencies"
+          - "dependabot:npm"
+      groups:
+          storybook:
+              patterns:
+                  - "@storybook/*"
+                  - "storybook"
+                  - "storybook-*"
+          jest-and-testing:
+              patterns:
+                  - "jest"
+                  - "jest-*"
+                  - "@types/jest"
+                  - "@testing-library/*"
+                  - "ts-jest"
+                  - "identity-obj-proxy"
+          eslint:
+              patterns:
+                  - "eslint"
+                  - "eslint-*"
+                  - "@eslint/*"
+                  - "@typescript-eslint/*"
+                  - "typescript-eslint"
+                  - "globals"
+          prettier:
+              patterns:
+                  - "prettier"
+                  - "eslint-plugin-prettier"
+                  - "eslint-config-prettier"
+          react:
+              patterns:
+                  - "react"
+                  - "react-dom"
+                  - "@types/react"
+                  - "@types/react-dom"
+          rollup-and-build:
+              patterns:
+                  - "rollup"
+                  - "@rollup/*"
+                  - "rollup-*"
+          sass:
+              patterns:
+                  - "sass"
+                  - "sass-loader"
+          typescript:
+              patterns:
+                  - "typescript"
+
+    - package-ecosystem: github-actions
+      directory:
+          - "/"
+          - "/.github/actions/*"
+      schedule:
+          interval: "cron"
+          cronjob: "0 6 * * 1"
+      open-pull-requests-limit: 10
+      cooldown:
+          default-days: 1
+      commit-message:
+          prefix: "dependabot(ci)"
+      labels:
+          - "dependencies"
+          - "dependabot:github-actions"
+      groups:
+          github-actions:
+              patterns:
+                  - "*"
